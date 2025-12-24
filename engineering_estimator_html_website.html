@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Engineering Estimator - Professional Construction Estimation and CAD Services for contractors, builders, architects, and developers. Accurate and reliable solutions.">
+    <title>Engineering Estimator</title>
+    <style>
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { line-height: 1.6; color: #333; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; }
+
+        /* Header */
+        header { background: #004080; color: #fff; padding: 20px 0; }
+        header nav { display: flex; justify-content: space-between; align-items: center; width: 90%; margin: auto; }
+        header nav ul { display: flex; list-style: none; }
+        header nav ul li { margin-left: 20px; }
+        header nav a { color: #fff; font-weight: bold; }
+
+        /* Hero Section */
+        .hero { background: #e6f0ff; padding: 100px 20px; text-align: center; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+        .hero a { background: #004080; color: #fff; padding: 15px 30px; border-radius: 5px; font-weight: bold; }
+
+        /* Sections */
+        section { padding: 80px 20px; width: 90%; margin: auto; }
+        section h2 { text-align: center; margin-bottom: 40px; font-size: 2rem; color: #004080; }
+        .services, .portfolio, .blog { display: flex; flex-wrap: wrap; justify-content: space-between; }
+        .service, .portfolio-item, .blog-item { flex: 0 0 48%; background: #f4f4f4; margin-bottom: 20px; padding: 20px; border-radius: 5px; }
+
+        /* Process & Pricing */
+        .process-step, .pricing-tier { margin-bottom: 20px; padding: 20px; border-left: 5px solid #004080; background: #f9f9f9; }
+
+        /* Contact */
+        .contact form { display: flex; flex-direction: column; }
+        .contact input, .contact textarea { padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        .contact button { background: #004080; color: #fff; padding: 15px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; }
+
+        /* Footer */
+        footer { background: #004080; color: #fff; padding: 30px 20px; text-align: center; }
+        footer a { color: #fff; }
+
+        /* Responsive */
+        @media(max-width:768px){
+            .services, .portfolio, .blog { flex-direction: column; }
+            .service, .portfolio-item, .blog-item { flex: 0 0 100%; }
+            header nav ul { flex-direction: column; margin-top: 10px; }
+            header nav ul li { margin-left: 0; margin-bottom: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo"><h2>Engineering Estimator</h2></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <h1>Accurate. Reliable. Professional Estimation Solutions</h1>
+        <p>Professional construction estimation and CAD services for local and global contractors, builders, architects, and developers.</p>
+        <a href="#contact">Get a Quote</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Engineering Estimator is a Pakistan-based professional construction estimation and CAD services provider. We specialize in residential, commercial, and industrial projects, delivering accurate cost estimates, detailed quantity takeoffs, and professional CAD drawings. Our mission is to support construction professionals with clear, defensible, and market-aligned estimates that reduce risk and improve bidding confidence.</p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Construction Cost Estimation</h3>
+                <p>Residential, commercial, and industrial projects, trade-wise estimates, labor, material, and equipment costing.</p>
+            </div>
+            <div class="service">
+                <h3>Quantity Material Takeoffs</h3>
+                <p>Detailed BOQs, accurate takeoffs from drawings and specifications, Excel-based deliverables.</p>
+            </div>
+            <div class="service">
+                <h3>Blueprint & Drawing Estimating</h3>
+                <p>Takeoffs from architectural and structural drawings, cross-checked quantities for minimal errors.</p>
+            </div>
+            <div class="service">
+                <h3>Outsource / Freelance Estimating</h3>
+                <p>Dedicated estimating support for contractors and companies, flexible engagement.</p>
+            </div>
+            <div class="service">
+                <h3>Renovation & Remodeling Estimation</h3>
+                <p>Additions, alterations, and refurbishment projects with cost comparisons and scope validation.</p>
+            </div>
+            <div class="service">
+                <h3>Specialty Estimating Services</h3>
+                <p>Sitework, telecom, equipment, and infrastructure-related estimates.</p>
+            </div>
+            <div class="service">
+                <h3>CAD Drawing Services</h3>
+                <p>2D drafting, as-built drawings, redline corrections, and professional CAD support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process">
+        <h2>Our Process</h2>
+        <div class="process-step">
+            <h3>1. Submit Your Plans</h3>
+            <p>Upload drawings, send files by email, or contact us directly.</p>
+        </div>
+        <div class="process-step">
+            <h3>2. Scope Review & Quotation</h3>
+            <p>We analyze your project and provide a clear quotation within 24–48 hours.</p>
+        </div>
+        <div class="process-step">
+            <h3>3. Project Execution</h3>
+            <p>Estimates and drawings are prepared using professional tools and industry standards.</p>
+        </div>
+        <div class="process-step">
+            <h3>4. Quality Check</h3>
+            <p>All deliverables are reviewed for accuracy and completeness.</p>
+        </div>
+        <div class="process-step">
+            <h3>5. Final Delivery</h3>
+            <p>Reports provided in editable formats (Excel, PDF, CAD).</p>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <h2>Pricing</h2>
+        <div class="pricing-tier">
+            <h3>Market-Aligned Custom Pricing</h3>
+            <p>Pricing depends on project size, complexity, and turnaround time. First order gets <strong>30% discount</strong>.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact">
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" rows="5" placeholder="Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <p>Phone: +92 326 7852600</p>
+            <p>Email: <a href="mailto:Engineeringestimators@gmail.com">Engineeringestimators@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/company/104226616/" target="_blank">Visit Profile</a></p>
+            <p>Location: Pakistan</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Engineering Estimator. All Rights Reserved.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+    </footer>
+
+</body>
+</html>
